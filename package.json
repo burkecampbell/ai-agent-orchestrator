@@ -1,0 +1,39 @@
+{
+  "name": "ai-agent-orchestrator",
+  "version": "1.2.0",
+  "description": "Production orchestration framework for Claude Code agents: tiered model routing, parallel scout fan-out, hard governance gates, and token economy tracking. Extracted from a system that runs a real business.",
+  "type": "module",
+  "main": "src/orchestrator.js",
+  "exports": {
+    ".": "./src/orchestrator.js",
+    "./tiers": "./src/tiers.js",
+    "./agents": "./src/agents.js",
+    "./governance": "./src/governance.js",
+    "./token-tracker": "./src/token-tracker.js"
+  },
+  "scripts": {
+    "example": "node examples/marketing-agency.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "ai",
+    "claude",
+    "claude-code",
+    "orchestration",
+    "automation",
+    "agents",
+    "mcp",
+    "agent-sdk",
+    "subagents",
+    "token-economy"
+  ],
+  "author": "Burke Campbell (https://github.com/burkecampbell)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/burkecampbell/ai-agent-orchestrator.git"
+  }
+}

@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+.credentials/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Runtime artifacts
+.token-ledger.json
+.session-state/
+PICKUP.local.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Build output
+dist/
+coverage/
